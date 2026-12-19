@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RePlay — Support · RC2 Game Studio</title>
+<meta name="description" content="Support for RePlay, a personal music player by RC2 Game Studio.">
+<style>
+  :root { --bg:#0b0b0f; --surface:#14141a; --surface2:#1c1c24; --text:#f5f3ee; --muted:rgba(245,243,238,.66); --hair:rgba(255,255,255,.09); }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(1100px 500px at 50% -180px, rgba(255,107,74,.22), transparent 60%), var(--bg); color:var(--text); font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  a { color:#ffb38a; }
+  .wrap { max-width:820px; margin:0 auto; padding:28px 20px 64px; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:12px; font-weight:700; letter-spacing:-.02em; font-size:20px; }
+  .logo { width:38px; height:38px; border-radius:11px; background:linear-gradient(135deg,#ff5f45,#ffb020); display:grid; place-items:center; color:#1a0b06; font-size:17px; box-shadow:0 8px 24px rgba(255,107,74,.32); }
+  .brand small { display:block; font-size:12px; font-weight:500; color:var(--muted); letter-spacing:0; }
+  .lang { display:flex; gap:6px; }
+  .lang button { background:var(--surface2); color:var(--text); border:1px solid var(--hair); border-radius:999px; padding:7px 14px; font:inherit; font-size:13px; cursor:pointer; }
+  .lang button.on { background:linear-gradient(135deg,#ff5f45,#ffb020); color:#1a0b06; border-color:transparent; font-weight:600; }
+  h1 { font-size:34px; line-height:1.15; letter-spacing:-.03em; margin:34px 0 8px; }
+  .meta { color:var(--muted); font-size:14px; margin-bottom:24px; }
+  section.card { background:linear-gradient(180deg, var(--surface), #101016); border:1px solid var(--hair); border-radius:20px; padding:22px 24px; margin:14px 0; }
+  h2 { font-size:18px; margin:0 0 8px; }
+  p, li { color:#ddd9d2; }
+  ul { padding-left:20px; margin:8px 0; }
+  .btn { display:inline-block; margin-top:10px; background:linear-gradient(135deg,#ff5f45,#ffb020); color:#1a0b06; font-weight:700; text-decoration:none; padding:11px 18px; border-radius:999px; }
+  footer { margin-top:34px; color:var(--muted); font-size:13px; border-top:1px solid var(--hair); padding-top:18px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><div class="logo">▶</div><div>RePlay<small>A product of RC2 Game Studio</small></div></div>
+    <div class="lang">
+      <button id="btn-en" class="on" onclick="setLang('en')">English</button>
+      <button id="btn-pt" onclick="setLang('pt')">Português</button>
+    </div>
+  </header>
+
+  <main id="lang-en">
+    <h1>Support</h1>
+    <div class="meta">RePlay — a personal music player by RC2 Game Studio</div>
+    <section class="card">
+      <h2>Talk to us</h2>
+      <p>Questions, bug reports, suggestions or privacy requests? E-mail us — we usually reply within 2 business days.</p>
+      <a class="btn" href="mailto:rc2kakui@gmail.com?subject=RePlay%20Support">rc2kakui@gmail.com</a>
+      <p style="margin-top:14px">More about RC2 Game Studio: <a href="https://www.rc2kakui.app">https://www.rc2kakui.app</a></p>
+    </section>
+    <section class="card">
+      <h2>Frequently asked questions</h2>
+      <p><strong>How do I add my music?</strong><br>Open RePlay, tap Import and pick the audio files from your device (MP3, M4A, AAC, FLAC, WAV, OGG or OPUS, up to 500 MB each). RePlay extracts title, artist, cover and waveform automatically.</p>
+      <p><strong>Does RePlay work offline?</strong><br>Your imported tracks play from your personal library; an internet connection is required to sign in, import new files and sync between devices.</p>
+      <p><strong>How do I delete my account?</strong><br>In the app go to Settings → Delete account. This permanently removes your profile, library, playlists and audio files. You can also e-mail us.</p>
+      <p><strong>I found a bug or want a feature.</strong><br>Send us an e-mail with your device model, iOS version and a short description of what happened.</p>
+    </section>
+    <section class="card">
+      <h2>Legal</h2>
+      <p><a href="privacy.html">Privacy Policy</a> · © 2026 RC2 Game Studio</p>
+    </section>
+  </main>
+
+  <main id="lang-pt" hidden>
+    <h1>Suporte</h1>
+    <div class="meta">RePlay — player de música pessoal da RC2 Game Studio</div>
+    <section class="card">
+      <h2>Fale com a gente</h2>
+      <p>Dúvidas, problemas, sugestões ou pedidos de privacidade? Envie um e-mail — normalmente respondemos em até 2 dias úteis.</p>
+      <a class="btn" href="mailto:rc2kakui@gmail.com?subject=Suporte%20RePlay">rc2kakui@gmail.com</a>
+      <p style="margin-top:14px">Conheça a RC2 Game Studio: <a href="https://www.rc2kakui.app">https://www.rc2kakui.app</a></p>
+    </section>
+    <section class="card">
+      <h2>Perguntas frequentes</h2>
+      <p><strong>Como adiciono minhas músicas?</strong><br>Abra o RePlay, toque em Importar e escolha os arquivos de áudio do aparelho (MP3, M4A, AAC, FLAC, WAV, OGG ou OPUS, até 500 MB cada). O RePlay extrai título, artista, capa e waveform automaticamente.</p>
+      <p><strong>O RePlay funciona offline?</strong><br>As faixas importadas tocam a partir da sua biblioteca pessoal; é preciso internet para entrar na conta, importar novos arquivos e sincronizar entre aparelhos.</p>
+      <p><strong>Como excluo minha conta?</strong><br>No app, vá em Ajustes → Excluir conta. Isso remove permanentemente seu perfil, biblioteca, playlists e arquivos de áudio. Você também pode pedir por e-mail.</p>
+      <p><strong>Encontrei um problema ou quero sugerir algo.</strong><br>Mande um e-mail com o modelo do aparelho, a versão do iOS e uma descrição curta do que aconteceu.</p>
+    </section>
+    <section class="card">
+      <h2>Legal</h2>
+      <p><a href="privacy.html#pt">Política de Privacidade</a> · © 2026 RC2 Game Studio</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 RC2 Game Studio. RePlay is a product of RC2 Game Studio.</span>
+    <span><a href="https://www.rc2kakui.app">rc2kakui.app</a> · <a href="privacy.html">Privacy</a></span>
+  </footer>
+</div>
+<script>
+function setLang(l){
+  document.documentElement.lang = l === 'pt' ? 'pt-BR' : 'en';
+  document.getElementById('lang-en').hidden = l !== 'en';
+  document.getElementById('lang-pt').hidden = l !== 'pt';
+  document.getElementById('btn-en').classList.toggle('on', l === 'en');
+  document.getElementById('btn-pt').classList.toggle('on', l === 'pt');
+  try { history.replaceState(null, '', '#' + l); } catch (e) {}
+}
+if (location.hash === '#pt' || (navigator.language || '').toLowerCase().startsWith('pt') && location.hash !== '#en') setLang('pt');
+</script>
+</body>
+</html>
